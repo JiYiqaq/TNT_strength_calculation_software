@@ -1,5 +1,13 @@
 # TNT.exe - 屏距力度风速计算工具
 
+> [!WARNING]
+> **本项目已停止维护并归档。** 现有源码与 `dist/TNT.exe` 仅作留档参考，不再修复 Bug 或新增功能。
+>
+> **推荐使用新版替代软件：[TNT 弹道计算器（tnt-ballistics-calculator）](https://github.com/JiYiqaq/tnt-ballistics-calculator)**
+> - 面向《TNT 弹道轨迹》及同类私服（如 TNT Q-Seven、这不是TNT）的 Windows 桌面多功能工具；
+> - 支持自动识别敌我距离、高低落差、风向风速与地形障碍，集成 **实时弹道辅助**、**AI 自动对战** 与 **日常全自动挂机**，开箱即用；
+> - 仓库地址：https://github.com/JiYiqaq/tnt-ballistics-calculator
+
 TNT.exe 是一个用于 **《这不是TNT》**（原 **TNT弹道轨迹**）游戏的计算软件。它帮助玩家在游戏中计算攻击所需的角度、力度和风速，从而提高命中率和游戏体验。
 
 ## 功能特点
@@ -48,7 +56,8 @@ TNT.exe 是一个用于 **《这不是TNT》**（原 **TNT弹道轨迹**）游�
 
 - 由 [迹屹]借助ChatGPT 开发，旨在帮助《这不是TNT》游戏玩家进行精准计算。
 
-## 贡献
+## 开源协议与维护状态
 
-欢迎任何形式的贡献！如果你发现 bug 或有新的功能建议，欢迎提交问题报告。
+- 本仓库已归档为只读状态，不再接受新的 Issue 或 Pull Request；如需获取持续更新，请前往 **[tnt-ballistics-calculator](https://github.com/JiYiqaq/tnt-ballistics-calculator)**。
+- 本项目采用 [MIT License](LICENSE) 开源，欢迎自行 Fork 修改与留档使用。
 
